@@ -15,7 +15,7 @@ const [result, setResult] = useState("");
     event.preventDefault();
     setResult("Sending...");
     const formData = new FormData(event.target);
-    formData.append("access_key", "d19fe489-4144-4ecc-8b7f-e16bd1d589a6");
+    formData.append("access_key", "my private key");
 
     const res = await fetch("https://api.web3forms.com/submit", {
     method: "POST",
